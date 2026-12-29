@@ -1,5 +1,5 @@
 [project]
-name = ""
+name = "apple-music-readme"
 version = "0.0.1"
 dependencies = [
     "black==22.10.0",
